@@ -1,0 +1,6 @@
+# Subdomínio de páginas de vendas para tráfego pago.
+# Fora da busca de propósito: aqui rodam variações de oferta e preços de teste,
+# que não devem virar resultado público nem competir com {{DOMINIO}}.
+# Anúncio pago não precisa de indexação para rodar.
+User-agent: *
+Disallow: /

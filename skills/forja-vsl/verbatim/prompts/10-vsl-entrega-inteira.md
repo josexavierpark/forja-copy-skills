@@ -1,0 +1,1 @@
+Entrega: esta copy é uma VSL longa, falada. Reescreva a VSL inteira, do começo ao fim, mantendo os mesmos movimentos, na mesma ordem, com os dados da minha oferta no lugar dos do exemplo. A CTA vale para o fim da VSL, no trecho da oferta. Devolva só o texto falado, sem título, sem marcação de tempo e sem comentário.

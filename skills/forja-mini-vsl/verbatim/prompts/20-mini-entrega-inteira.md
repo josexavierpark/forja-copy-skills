@@ -1,0 +1,1 @@
+Entrega: esta copy é uma mini-VSL falada, que a pessoa assiste {MOMENTO}. Reescreva o vídeo inteiro, do começo ao fim, mantendo os mesmos movimentos, na mesma ordem, com os dados da minha oferta no lugar dos do exemplo. A CTA vale para o fim do vídeo. Devolva só o texto falado, sem título, sem marcação de tempo e sem comentário.

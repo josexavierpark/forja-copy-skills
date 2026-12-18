@@ -1,0 +1,5 @@
+{
+ "_nota": "O que a DNA central (forja-skill/dna/forma.json) liga ou acrescenta para este formato. 'ativar' escolhe entre os opcionais da central: negrito, emoji, hashtag, dinheiro, escassez, destino-como-produto. 'bloqueia' acrescenta padrões só desta skill (mesmo formato da central). Apague esta nota.",
+ "ativar": [],
+ "bloqueia": []
+}

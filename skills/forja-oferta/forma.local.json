@@ -1,0 +1,5 @@
+{
+ "_nota": "A forja-oferta escreve briefing, não anúncio: dinheiro e números de oferta são permitidos (vêm do material ou do usuário). Ocupados de cada briefing entram por um segundo --local (<briefing>/ocupados.json).",
+ "ativar": ["emoji", "hashtag"],
+ "bloqueia": []
+}

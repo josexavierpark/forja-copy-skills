@@ -1,0 +1,107 @@
+# ============================================================================
+# {{SUBDOMINIO}}  ·  raiz do subdomínio de páginas de vendas
+#
+# Troque {{SUBDOMINIO}}, {{DOMINIO}} e {{DOMINIO_RASTREIO}} antes de subir.
+#
+# Este arquivo fica na RAIZ do subdomínio e vale para todas as páginas dentro
+# dele. As regras descem sozinhas para as subpastas, então cada página nova
+# entra pronta, sem precisar do próprio .htaccess.
+#
+# Configuração: HTTPS, cabeçalhos, cache, compressão e bloqueio de indexação.
+#
+# Este arquivo COMEÇA COM PONTO. No Gerenciador de Arquivos do cPanel ele fica
+# invisível até ligar "Configurações > Mostrar arquivos ocultos (dotfiles)".
+# Ele sobe e funciona mesmo escondido, mas sem ligar essa opção você não
+# consegue conferir que chegou.
+# ============================================================================
+
+RewriteEngine On
+
+# --- HTTPS obrigatório ------------------------------------------------------
+# A exceção do /.well-known/ existe por causa da renovação do certificado. A
+# autoridade certificadora valida o domínio buscando um arquivo temporário ali
+# POR HTTP. Sem a exceção, esse pedido cai no redirecionamento e a validação
+# passa a depender do certificado antigo ainda estar válido. No dia em que não
+# estiver, a renovação falha calada e o site cai com aviso de segurança.
+RewriteCond %{HTTPS} !=on
+RewriteCond %{HTTP:X-Forwarded-Proto} !https
+RewriteCond %{REQUEST_URI} !^/\.well-known/
+RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [R=301,L]
+
+<IfModule mod_headers.c>
+  # --- Segurança ------------------------------------------------------------
+  # Sem SAMEORIGIN/DENY em X-Frame-Options: o próprio GTM usa iframe em alguns
+  # modos de preview. DENY quebraria a depuração das tags.
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set Permissions-Policy "geolocation=(), microphone=(), camera=()"
+  Header always set Strict-Transport-Security "max-age=31536000; includeSubDomains"
+
+  # --- Fora do Google -------------------------------------------------------
+  # Aqui moram páginas de tráfego pago, incluindo variações da mesma oferta em
+  # teste e preços promocionais. Se o Google indexar:
+  #   1. o preço de teste vira resultado público, fora do contexto do funil, e
+  #      continua aparecendo depois que a promoção acaba;
+  #   2. várias LPs quase iguais sob o mesmo domínio da marca só somam páginas
+  #      rasas ao perfil de {{DOMINIO}}, sem trazer busca nenhuma;
+  #   3. duas versões da mesma oferta indexadas competem entre si.
+  # Anúncio do Meta e do Google roda igual com noindex: a indexação não é
+  # requisito nenhum para tráfego pago.
+  # Para liberar a indexação de UMA página, veja a observação no fim do arquivo.
+  Header always set X-Robots-Tag "noindex, nofollow"
+
+  # --- Content-Security-Policy: DESLIGADA DE PROPÓSITO ----------------------
+  # Esta página existe para converter tráfego pago, e o GTM vai receber pixels
+  # novos com o tempo (Meta, GA4, Google Ads, TikTok). Uma CSP ativa bloqueia
+  # domínio que não esteja na lista e o faz EM SILÊNCIO: a página abre inteira,
+  # o anúncio roda, e a conversão simplesmente não é registrada.
+  #
+  # Se quiser ligar, descomente a linha abaixo e DEPOIS teste cada pixel no
+  # Preview do GTM. Ao adicionar uma ferramenta nova, acrescente o domínio dela
+  # aqui, senão ela morre calada.
+  # Header always set Content-Security-Policy "default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://{{DOMINIO_RASTREIO}} https://www.googletagmanager.com https://www.google-analytics.com https://connect.facebook.net https://www.googleadservices.com https://googleads.g.doubleclick.net; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://{{DOMINIO_RASTREIO}} https://www.google-analytics.com https://analytics.google.com https://www.googletagmanager.com https://connect.facebook.net https://www.facebook.com; frame-src https://{{DOMINIO_RASTREIO}} https://www.googletagmanager.com; base-uri 'self'; object-src 'none'"
+
+  # --- Cache ----------------------------------------------------------------
+  # HTML sempre fresco: correção de copy ou de preço entra no ar na hora.
+  <FilesMatch "\.html$">
+    Header set Cache-Control "public, max-age=0, must-revalidate"
+  </FilesMatch>
+  # As imagens podem ser trocadas mantendo o mesmo nome durante a iteração da
+  # página. Um dia de cache com revalidação em segundo plano evita que quem já
+  # visitou fique preso na versão antiga.
+  <FilesMatch "\.(webp|png|jpe?g|gif|svg|avif)$">
+    Header set Cache-Control "public, max-age=86400, stale-while-revalidate=604800"
+  </FilesMatch>
+</IfModule>
+
+# --- Compressão -------------------------------------------------------------
+# WebP já é comprimido: recomprimir só gasta CPU.
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css text/plain
+  AddOutputFilterByType DEFLATE application/javascript application/json
+  AddOutputFilterByType DEFLATE image/svg+xml
+</IfModule>
+
+# --- Tipos de arquivo -------------------------------------------------------
+# Servidor antigo pode não conhecer WebP e mandar como download.
+<IfModule mod_mime.c>
+  AddType image/webp .webp
+</IfModule>
+
+# --- Nada de listar diretório -----------------------------------------------
+Options -Indexes
+
+# --- Nada de arquivo oculto -------------------------------------------------
+# O servidor protege o .htaccess sozinho, mas só ele. Qualquer outro arquivo
+# começando com ponto que caia nesta pasta sai em texto puro para quem pedir a
+# URL. O .well-known não é afetado: é diretório, e os arquivos que o AutoSSL
+# cria lá dentro não começam com ponto.
+<FilesMatch "^\.">
+  Require all denied
+</FilesMatch>
+
+# --- Como liberar a indexação de uma página específica ----------------------
+# Crie um .htaccess DENTRO da pasta daquela página com a linha abaixo, que
+# sobrescreve a regra herdada daqui, e ajuste o robots.txt da raiz:
+#
+#   Header always set X-Robots-Tag "index, follow"

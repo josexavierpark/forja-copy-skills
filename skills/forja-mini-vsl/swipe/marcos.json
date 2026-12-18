@@ -1,0 +1,570 @@
+{
+ "MV-01": {
+  "linhas": 24,
+  "palavras": 984,
+  "conferido": true,
+  "mecanismo": {
+   "linha": 6,
+   "ancora": "Deixa eu te explicar o que está acontecendo.",
+   "pct": 21
+  },
+  "produto": {
+   "linha": 9,
+   "ancora": "A solução se chama Ativação das Fibras Profundas,",
+   "pct": 39
+  },
+  "oferta": {
+   "linha": 11,
+   "ancora": "No meu aplicativo, você vai ter treinos de",
+   "pct": 47
+  },
+  "destino": "checkout",
+  "pos_quiz": true,
+  "cita_diagnostico": true,
+  "arquitetura": "âncora 297, preço 37,90, bônus 3+surpresa, garantia 30 dias, escassez vagas"
+ },
+ "MV-02": {
+  "linhas": 41,
+  "palavras": 756,
+  "conferido": false,
+  "mecanismo": {
+   "linha": 8,
+   "ancora": "E a solução para baixa hormonal é o",
+   "pct": 18
+  },
+  "produto": {
+   "linha": 10,
+   "ancora": "30 anos, mas com a experiência que você",
+   "pct": 29
+  },
+  "oferta": {
+   "linha": 15,
+   "ancora": "No Desafio de Pilates em Casa 50+, você",
+   "pct": 39
+  },
+  "destino": "checkout",
+  "pos_quiz": true,
+  "cita_diagnostico": true,
+  "arquitetura": "âncora R$97, preço R$29, bônus grupo WhatsApp e gravações 30 dias, garantia não citada, escassez 50 vagas por turno"
+ },
+ "MV-03": {
+  "linhas": 89,
+  "palavras": 1171,
+  "conferido": true,
+  "mecanismo": {
+   "linha": 25,
+   "ancora": "Eu chamo isso de adormecimento das fibras profundas.",
+   "pct": 28
+  },
+  "produto": {
+   "linha": 42,
+   "ancora": "Eu organizei todos os princípios dessa técnica em",
+   "pct": 44
+  },
+  "oferta": {
+   "linha": 46,
+   "ancora": "No meu aplicativo, você vai ter treinos de",
+   "pct": 47
+  },
+  "destino": "checkout",
+  "pos_quiz": true,
+  "cita_diagnostico": true,
+  "arquitetura": "âncora R$197 → preço R$37 → bônus 3 → garantia 7 dias → escassez vagas/turma amanhã"
+ },
+ "MV-04": {
+  "linhas": 55,
+  "palavras": 2434,
+  "conferido": false,
+  "mecanismo": {
+   "linha": 23,
+   "ancora": "Embaixo da nossa pele existe uma fina camada",
+   "pct": 36
+  },
+  "produto": {
+   "linha": 45,
+   "ancora": "Eu preparei especialmente para você um método completo",
+   "pct": 75
+  },
+  "oferta": {
+   "linha": 45,
+   "ancora": "Eu preparei especialmente para você um método completo",
+   "pct": 75
+  },
+  "destino": "checkout",
+  "pos_quiz": true,
+  "cita_diagnostico": true,
+  "arquitetura": "âncora: sessão de preenchimento 2-2,5 mil reais; preço: 12x de 20 reais ou 197 reais; bônus: 3 massagens e exercícios secretos coreanos + fita coreana com molde e frete grátis; garantia: 7 dias incondicional; escassez: 50 primeiras alunas e preço aumenta nas próximas horas"
+ },
+ "MV-05": {
+  "linhas": 126,
+  "palavras": 2106,
+  "conferido": false,
+  "mecanismo": {
+   "linha": 3,
+   "ancora": "Um único protocolo que reduz rugas e flacidez,",
+   "pct": 1
+  },
+  "produto": {
+   "linha": 2,
+   "ancora": "Se você chegou até aqui é porque nosso",
+   "pct": 0
+  },
+  "oferta": {
+   "linha": 4,
+   "ancora": "Você vai receber agora o acesso completo ao",
+   "pct": 3
+  },
+  "destino": "checkout",
+  "pos_quiz": true,
+  "cita_diagnostico": true,
+  "arquitetura": "âncora R$397, preço 5x R$8,39 ou R$37,90 à vista, bônus 4 presentes + surpresa, garantia 30 dias, escassez 97 vagas"
+ },
+ "MV-06": {
+  "linhas": 266,
+  "palavras": 2175,
+  "conferido": false,
+  "mecanismo": {
+   "linha": 39,
+   "ancora": "Depois dos 30 anos, o corpo feminino desenvolve",
+   "pct": 20
+  },
+  "produto": {
+   "linha": 32,
+   "ancora": "Olha, eu poderia ficar aqui te mostrando resultado",
+   "pct": 16
+  },
+  "oferta": {
+   "linha": 88,
+   "ancora": "Agora, deixa eu te explicar como o desafio",
+   "pct": 43
+  },
+  "destino": "checkout",
+  "pos_quiz": false,
+  "cita_diagnostico": false,
+  "arquitetura": "âncora 238, preço 67,90, bônus 4, garantia 30 dias, escassez por tempo"
+ },
+ "MV-07": {
+  "linhas": 101,
+  "palavras": 1784,
+  "conferido": false,
+  "mecanismo": {
+   "linha": 51,
+   "ancora": "Como é que você faz para ativar o",
+   "pct": 46
+  },
+  "produto": {
+   "linha": 68,
+   "ancora": "E foi só em 2020, quando eu fui",
+   "pct": 63
+  },
+  "oferta": {
+   "linha": 69,
+   "ancora": "São 28 treinos inteligentes, práticos e rápidos de",
+   "pct": 69
+  },
+  "destino": "checkout",
+  "pos_quiz": false,
+  "cita_diagnostico": false,
+  "arquitetura": "âncora R$255,80, preço R$127,90 (50% off), bônus suporte WhatsApp, garantia 28 dias, escassez 100 cupons"
+ },
+ "MV-08": {
+  "linhas": 150,
+  "palavras": 2246,
+  "conferido": false,
+  "mecanismo": {
+   "linha": 29,
+   "ancora": "É o chamado músculo PC.",
+   "pct": 22
+  },
+  "produto": {
+   "linha": 96,
+   "ancora": "Eu apresento para vocês o desafio de 21",
+   "pct": 65
+  },
+  "oferta": {
+   "linha": 98,
+   "ancora": "É um aplicativo onde eu te pego na",
+   "pct": 65
+  },
+  "destino": "checkout",
+  "pos_quiz": false,
+  "cita_diagnostico": false,
+  "arquitetura": "âncora R$334 → preço R$167 ou R$17,27/mês → bônus módulo fim do vício em pornografia → garantia 21 dias → escassez 187 cupons"
+ },
+ "MV-09": {
+  "linhas": 245,
+  "palavras": 2230,
+  "conferido": false,
+  "mecanismo": {
+   "linha": 96,
+   "ancora": "O segredo não está no exercício, está em",
+   "pct": 40
+  },
+  "produto": {
+   "linha": 21,
+   "ancora": "E depois do protocolo bumbum africano do Batista,",
+   "pct": 10
+  },
+  "oferta": {
+   "linha": 178,
+   "ancora": "Método bumbum africano completo.",
+   "pct": 70
+  },
+  "destino": "checkout",
+  "pos_quiz": true,
+  "cita_diagnostico": true,
+  "arquitetura": "âncora: procedimentos caros e frustração acumulada; preço: R$ 37,90 pagamento único; bônus: Desafio Ignição, Protocolo Joelho Sem Dor, suporte WhatsApp; garantia: 45 dias; escassez: oferta exclusiva para quem completou o diagnóstico, preço não volta"
+ },
+ "MV-10": {
+  "linhas": 115,
+  "palavras": 1354,
+  "conferido": false,
+  "mecanismo": {
+   "linha": 21,
+   "ancora": "Reativando um lubrificante natural",
+   "pct": 19
+  },
+  "produto": {
+   "linha": 48,
+   "ancora": "O aplicativo Cão 360",
+   "pct": 37
+  },
+  "oferta": {
+   "linha": 89,
+   "ancora": "Então, só pra você entender, você garante o",
+   "pct": 73
+  },
+  "destino": "checkout",
+  "pos_quiz": false,
+  "cita_diagnostico": false,
+  "arquitetura": "âncora 500-800 reais, preço R$13 em 12x ou R$127 Pix, bônus 300 reais (Canino Sem Bafo, protocolo Sem Coceira, Guia do Adestrador), garantia suporte 24h, escassez 143 vagas"
+ },
+ "MV-11": {
+  "linhas": 89,
+  "palavras": 1243,
+  "conferido": false,
+  "mecanismo": {
+   "linha": 29,
+   "ancora": "e comprar direto nas fábricas que fornecem pro",
+   "pct": 33
+  },
+  "produto": {
+   "linha": 1,
+   "ancora": "Oi gente, eu sou a Larissa, criadora da",
+   "pct": 0
+  },
+  "oferta": {
+   "linha": 40,
+   "ancora": "Aqui tem a lista das fábricas secretas que",
+   "pct": 41
+  },
+  "destino": "checkout",
+  "pos_quiz": false,
+  "cita_diagnostico": false,
+  "arquitetura": "âncora 200, preço 67, bônus comparativo/radar/top10/consultora/grupo VIP, garantia 7 dias, escassez tempo limitado"
+ },
+ "MV-12": {
+  "linhas": 124,
+  "palavras": 1726,
+  "conferido": false,
+  "mecanismo": {
+   "linha": 26,
+   "ancora": "Esse processo se chama autofagia.",
+   "pct": 24
+  },
+  "produto": {
+   "linha": 68,
+   "ancora": "O próximo passo é o desafio seca-jejum de",
+   "pct": 58
+  },
+  "oferta": {
+   "linha": 69,
+   "ancora": "De acordo com as respostas do seu teste,",
+   "pct": 58
+  },
+  "destino": "checkout",
+  "pos_quiz": true,
+  "cita_diagnostico": true,
+  "arquitetura": "âncora canetas >R$1000/mês e consulta R$397; preço R$29 (de R$147); bônus protocolo antissanfona, comunidade WhatsApp e bônus surpresa; garantia 30 dias; escassez 10 minutos"
+ },
+ "MV-13": {
+  "linhas": 36,
+  "palavras": 392,
+  "conferido": false,
+  "mecanismo": {
+   "linha": 4,
+   "ancora": "Aquilo mostra que o seu corpo entrou em",
+   "pct": 9
+  },
+  "produto": {
+   "linha": 16,
+   "ancora": "Um plano de emagrecimento personalizado.",
+   "pct": 43
+  },
+  "oferta": {
+   "linha": 16,
+   "ancora": "Um plano de emagrecimento personalizado.",
+   "pct": 43
+  },
+  "destino": "pagina",
+  "pos_quiz": true,
+  "cita_diagnostico": true,
+  "arquitetura": "âncora: consulta de nutricionista a 300 reais (l.33); preço: não revelado, só 'não vai pagar 300' (l.35); bônus: lista de substituições para comer fora (l.18); garantia: ausente; escassez: 'nunca mais vai ver por esse preço' (l.35)"
+ },
+ "MV-14": {
+  "linhas": 17,
+  "palavras": 870,
+  "conferido": false,
+  "mecanismo": {
+   "linha": 3,
+   "ancora": "Você sabia que os parasitas podem ser a",
+   "pct": 12
+  },
+  "produto": {
+   "linha": 11,
+   "ancora": "Foi assim que eu desenvolvi o Protocolo Natural",
+   "pct": 66
+  },
+  "oferta": {
+   "linha": 11,
+   "ancora": "Foi assim que eu desenvolvi o Protocolo Natural",
+   "pct": 66
+  },
+  "destino": "checkout",
+  "pos_quiz": true,
+  "cita_diagnostico": true,
+  "arquitetura": "âncora: parasitas como causa raiz; preço: R$ 47; bônus: não citado; garantia: não citada; escassez: vagas limitadas por dia e protocolo apagado"
+ },
+ "MV-15": {
+  "linhas": 20,
+  "palavras": 1718,
+  "conferido": false,
+  "mecanismo": {
+   "linha": 5,
+   "ancora": "Essa técnica age diretamente sobre os instintos mais",
+   "pct": 21
+  },
+  "produto": {
+   "linha": 2,
+   "ancora": "Para receber seu Ritual da Chama Eterna, você",
+   "pct": 4
+  },
+  "oferta": {
+   "linha": 14,
+   "ancora": "Agora preste muita atenção: só para quem garantir",
+   "pct": 67
+  },
+  "destino": "checkout",
+  "pos_quiz": true,
+  "cita_diagnostico": true,
+  "arquitetura": "âncora 99 dólares por técnica (297 total, 647 com bônus), preço 17,90, bônus 3 presentes + bônus secreto, garantia 30 dias, escassez 15 minutos e botão verde com rituais disponíveis"
+ },
+ "MV-16": {
+  "linhas": 132,
+  "palavras": 2007,
+  "conferido": false,
+  "mecanismo": {
+   "linha": 66,
+   "ancora": "simples. Uma mulher não termina um relacionamento só",
+   "pct": 50
+  },
+  "produto": {
+   "linha": 35,
+   "ancora": "Foi exatamente por isso que eu desenvolvi o",
+   "pct": 24
+  },
+  "oferta": {
+   "linha": 35,
+   "ancora": "Foi exatamente por isso que eu desenvolvi o",
+   "pct": 24
+  },
+  "destino": "checkout",
+  "pos_quiz": false,
+  "cita_diagnostico": false,
+  "arquitetura": "âncora em centenas de dólares (114), preço US$ 12,90 (115), bônus surpresa + WhatsApp pessoal (106-110), garantia 30 dias (124), escassez último dia/limitado por dia (127-130)"
+ },
+ "MV-17": {
+  "linhas": 101,
+  "palavras": 2586,
+  "conferido": false,
+  "mecanismo": {
+   "linha": 24,
+   "ancora": "E quando caem abaixo de certo nível, ele",
+   "pct": 29
+  },
+  "produto": {
+   "linha": 40,
+   "ancora": "Esse conjunto de 33 frases, junto com o",
+   "pct": 41
+  },
+  "oferta": {
+   "linha": 81,
+   "ancora": "A verdade é que a biologia e as",
+   "pct": 80
+  },
+  "destino": "checkout",
+  "pos_quiz": true,
+  "cita_diagnostico": true,
+  "arquitetura": "âncora 700 dólares (soma de terapia, consulta e livro), preço 14,90, bônus 4 manuais/áudios, garantia 30 dias, escassez por urgência de agir agora"
+ },
+ "MV-18": {
+  "linhas": 61,
+  "palavras": 1816,
+  "conferido": false,
+  "mecanismo": {
+   "linha": 17,
+   "ancora": "É simplesmente porque aplicamos neles o método dos",
+   "pct": 27
+  },
+  "produto": {
+   "linha": 3,
+   "ancora": "O que a gente faz na Manstery?",
+   "pct": 2
+  },
+  "oferta": {
+   "linha": 50,
+   "ancora": "Irmão, agora mesmo você tem uma oportunidade incrível.",
+   "pct": 90
+  },
+  "destino": "agendamento",
+  "pos_quiz": false,
+  "cita_diagnostico": false,
+  "arquitetura": "escassez (7 vagas/mês) → chamada de diagnóstico gratuita → garantia de satisfação 100% → CTA agendamento"
+ },
+ "MV-19": {
+  "linhas": 42,
+  "palavras": 842,
+  "conferido": false,
+  "mecanismo": {
+   "linha": 7,
+   "ancora": "Deixa eu te contar sobre meu sistema exclusivo",
+   "pct": 12
+  },
+  "produto": {
+   "linha": 24,
+   "ancora": "Apenas agora, nesta página, você vai adquirir o",
+   "pct": 55
+  },
+  "oferta": {
+   "linha": 24,
+   "ancora": "Apenas agora, nesta página, você vai adquirir o",
+   "pct": 55
+  },
+  "destino": "checkout",
+  "pos_quiz": true,
+  "cita_diagnostico": false,
+  "arquitetura": "âncora R$371 (bônus) → preço R$97 → bônus 3 → garantia 30 dias → escassez só nesta página"
+ },
+ "MV-20": {
+  "linhas": 34,
+  "palavras": 816,
+  "conferido": false,
+  "mecanismo": {
+   "linha": 7,
+   "ancora": "Vendo quantos homens passavam por isso, desenvolvi um",
+   "pct": 27
+  },
+  "produto": {
+   "linha": 8,
+   "ancora": "Te apresento o Reconexão Magnética.",
+   "pct": 29
+  },
+  "oferta": {
+   "linha": 28,
+   "ancora": "Então clica no botão verde abaixo agora e",
+   "pct": 71
+  },
+  "destino": "checkout",
+  "pos_quiz": true,
+  "cita_diagnostico": false,
+  "arquitetura": "âncora R$197, preço R$47, bônus Gatilhos Magnéticos + Falando de Sexo, garantia 30 dias, escassez só hoje nesta página"
+ },
+ "MV-21": {
+  "linhas": 49,
+  "palavras": 847,
+  "conferido": false,
+  "mecanismo": {
+   "linha": 6,
+   "ancora": "A maioria continua bloqueada porque as bênçãos não",
+   "pct": 6
+  },
+  "produto": {
+   "linha": 42,
+   "ancora": "Vou fazer a sua leitura de ressonância completa",
+   "pct": 86
+  },
+  "oferta": {
+   "linha": 42,
+   "ancora": "Vou fazer a sua leitura de ressonância completa",
+   "pct": 86
+  },
+  "destino": "pagina",
+  "pos_quiz": true,
+  "cita_diagnostico": true,
+  "arquitetura": "sem âncora explícita, sem preço, sem bônus, sem garantia, escassez por janela curta e fila limitada"
+ },
+ "MV-22": {
+  "linhas": 21,
+  "palavras": 632,
+  "conferido": false,
+  "mecanismo": {
+   "linha": 6,
+   "ancora": "Nossas receitas com a gelatina Mounjaro são 100%",
+   "pct": 13
+  },
+  "produto": {
+   "linha": 2,
+   "ancora": "Olá, eu sou o doutor Renan Botelho, e",
+   "pct": 0
+  },
+  "oferta": {
+   "linha": 16,
+   "ancora": "Além da receita da gelatina Mounjaro, eu recebi",
+   "pct": 59
+  },
+  "destino": "checkout",
+  "pos_quiz": true,
+  "cita_diagnostico": true,
+  "arquitetura": "âncora: consulta presencial >R$700; preço: taxa única R$27 sem mensalidade; bônus: acompanhamento WhatsApp, grupo exclusivo, cardápios, exercícios, consultoria online, lista de vilões; garantia: 30 dias com reembolso e material grátis; escassez: ausente"
+ },
+ "MV-24": {
+  "linhas": 5,
+  "palavras": 237,
+  "conferido": false,
+  "mecanismo": {
+   "linha": 2,
+   "ancora": "Mas tudo mudou quando descobri os geladinhos gourmet.",
+   "pct": 26
+  },
+  "produto": null,
+  "oferta": null,
+  "destino": "pagina",
+  "pos_quiz": true,
+  "cita_diagnostico": true,
+  "arquitetura": "sem oferta apresentada; apenas convite para clicar e descobrir perfil"
+ },
+ "MV-25": {
+  "linhas": 128,
+  "palavras": 1958,
+  "conferido": false,
+  "mecanismo": {
+   "linha": 8,
+   "ancora": "E para que isso aconteça, você precisa entender",
+   "pct": 10
+  },
+  "produto": {
+   "linha": 64,
+   "ancora": "E por isso criei o Código da Reconquista.",
+   "pct": 60
+  },
+  "oferta": {
+   "linha": 65,
+   "ancora": "Um protocolo personalizado que vai te mostrar como",
+   "pct": 60
+  },
+  "destino": "pagina",
+  "pos_quiz": false,
+  "cita_diagnostico": false,
+  "arquitetura": "âncora: consulta de psicanálise a 600 dólares e cursinho acima de 100 dólares; preço: 14,90 dólares (sobe para 97 após 15 segundos); bônus: presente surpresa; garantia: 30 dias com devolução total + 10 dólares; escassez: timer de 15 segundos antes de subir para 97 dólares"
+ }
+}

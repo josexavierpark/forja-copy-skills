@@ -1,0 +1,36 @@
+{
+ "versao": "2026-11-11",
+ "_nota": "Fonte única dos padrões mecânicos de forma de todas as skills de copy. Regras e motivos em regras.md. Regex Python, sem diferenciar maiúsculas (exceto onde \"caixa\": true). bloqueia = falha sempre. conta = só falha por densidade. opcionais = cada skill liga os que valem para o formato dela no forma.local.json.",
+ "bloqueia": [
+  {"nome": "travessão", "regex": "—|–| -- "},
+  {"nome": "não é X, é Y", "regex": "\\bnão (é|era|foi|está|estava|se trata|tem a ver)\\b[^.!?\\n]{2,60}[,.;:] ?(é|era|foi|e sim|mas sim|o que)\\b"},
+  {"nome": "isso não é X. É Y.", "regex": "\\bisso não (é|era) [^.!?\\n]{1,40}\\. ?(é|era)\\b"},
+  {"nome": "X não é o culpado", "regex": "não (é|era) (o|a) (culpad|vil[ãa]o|problema)"},
+  {"nome": "não era falta de X nem Y", "regex": "não (é|era|foi) (falta|culpa|questão) de [^.!?\\n]{2,40}\\bnem\\b"},
+  {"nome": "negação em série", "regex": "(^|[.!?]\\s+)não [^.!?\\n]{2,60}[.!?]\\s+não "},
+  {"nome": "palavra-vício", "regex": "\\b(outrossim|vale ressaltar|vale lembrar|é importante (destacar|notar|observar)|cabe destacar|em suma|em conclusão|dito isso|posto isso|no que tange|sob essa ótica|por conseguinte|em última análise|ao fim e ao cabo|ademais|adicionalmente|mergulh\\w*|jornada|ecossistema|paradigma|sinergia|catalisador|holístic\\w*|divisor de águas|empoder\\w*|revolucion\\w*|alavancar|alavancagem|alavanqu\\w*|potencializ\\w*|desbrav\\w*|foment\\w*|multifacetad\\w*)\\b"},
+  {"nome": "fórmula do corpus", "regex": "tem (um )?nome[:,.]|existe\\. funciona|não é teoria|\\bé (só )?um passo\\b|você nunca ouviu falar nisso|aquela conclusão que dói|a notícia é simples|eu sei que parece|esse protocolo respeita"},
+  {"nome": "segredo revelado", "regex": "a verdade (que|é que) ninguém|o que ninguém (te )?(conta|contou|fala|falou)|ninguém te cont"},
+  {"nome": "pergunta-moldura", "regex": "(^|[.!?]\\s+)(a melhor parte|a parte boa|o melhor de tudo|o único limite|o detalhe|a pegadinha|o mais irônico)\\?"},
+  {"nome": "CTA nua", "regex": "clique aqui|(?<!botão de )(?<!botão )saiba mais(?! aqui)|garanta (já|seu|sua|a sua|o seu)|adquira|descubra agora|transforme sua vida|comece sua|inscreva-se agora|aproveite (essa|esta) oportunidade|não perca"},
+  {"nome": "abertura-cacoete", "regex": "^\\s*(você sabia que|e se eu te dissesse|imagine|nos dias de hoje|na era digital|você já se perguntou|olá, tudo bem)"},
+  {"nome": "fecho-resumo", "regex": "e é por isso que [^.!?\\n]{2,40} importa|como vimos"},
+  {"nome": "sigla como mecanismo", "regex": "\\bativ(ar|e|a) (o|a) [A-Z0-9]{3,6}\\b", "caixa": true},
+  {"nome": "frases-bumba em série", "regex": "(?:(?:^|[.!?]\\s+)[^\\s.!?]+(?: [^\\s.!?]+){0,2}[.!?]){5,}"},
+  {"nome": "palavra sem acento", "regex": "\\b(nao|voce|voces|tambem|entao|porem|alem|apos|ninguem|alguem|possivel|impossivel|tecnica|pratica|unico|unica|so que)\\b"},
+  {"nome": "rótulo vazado", "regex": "^(cta|hook|gancho|corpo|metadata|brief|voz)\\s*[:\\]-]"}
+ ],
+ "conta": {
+  "_nota": "Palavra comum que só vira vício quando se acumula. Falha a partir de 3 ocorrências por 400 palavras (somando todas as da lista).",
+  "limite_por_400": 3,
+  "regex": "\\b(portanto|entretanto|contudo|todavia|além disso|no entanto|naturalmente|efetivamente|consequentemente|dessa forma|nesse sentido|diante disso|a fim de|incrível|fantástico|impressionante|imprescindível|maximizar|agilizar|transformador\\w*|robust\\w*|abrangente|vibrante|elev(ar|e|a) (o|a|seu|sua)|desvend\\w*|capacitar|no fim do dia|no fim das contas)\\b"
+ },
+ "opcionais": {
+  "negrito": {"nome": "negrito", "regex": "\\*\\*"},
+  "emoji": {"nome": "emoji", "regex": "[\\U0001F300-\\U0001FAFF\\u2600-\\u27BF]"},
+  "hashtag": {"nome": "hashtag", "regex": "(^|\\s)#\\w"},
+  "dinheiro": {"nome": "dinheiro", "regex": "r\\$ ?\\d|\\breais\\b|\\b\\d+ ?mil reais"},
+  "escassez": {"nome": "escassez sem dossiê", "regex": "\\b\\d+ vagas?\\b|últimas? \\d+|só (até|hoje)|sai do ar|tirar do ar|até (amanhã|sexta|domingo)"},
+  "destino-como-produto": {"nome": "destino como produto", "regex": "\\b(esse|este|nesse|neste|no|o) (curso|treinamento|programa)\\b"}
+ }
+}

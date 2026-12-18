@@ -1,0 +1,8 @@
+{
+ "ativar": ["negrito", "dinheiro", "escassez"],
+ "bloqueia": [
+  {"nome": "contraste do curso (Muitos acham que)", "regex": "\\bmuitos? (acham|pensam|acreditam) que\\b"},
+  {"nome": "contraste do curso (na prática)", "regex": "\\bna prática,"},
+  {"nome": "venda em conteúdo orgânico", "regex": "\\b(compre|garanta (já|o seu|a sua)|link na bio pra comprar|cupom)\\b"}
+ ]
+}

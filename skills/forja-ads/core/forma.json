@@ -1,0 +1,20 @@
+{
+ "_nota": "Fonte única dos padrões mecânicos de forma. Regras em regras.md. Cada padrão é regex Python, sem diferenciar maiúsculas.",
+ "padroes": [
+  {"nome": "travessão", "regex": "—|–"},
+  {"nome": "não é X, é Y", "regex": "\\bnão (é|era|foi|está|estava|se trata|tem a ver)\\b[^.!?\\n]{2,60}[,.;:] ?(é|era|foi|e sim|mas sim|o que)\\b"},
+  {"nome": "X não é o culpado", "regex": "não (é|era) (o|a) (culpad|vil[ãa]o|problema)"},
+  {"nome": "não era falta de X nem Y", "regex": "não (é|era|foi) (falta|culpa|questão) de [^.!?\\n]{2,40}\\bnem\\b"},
+  {"nome": "negação em série", "regex": "(^|[.!?]\\s+)não [^.!?\\n]{2,60}[.!?]\\s+não "},
+  {"nome": "palavra-vício", "regex": "\\b(outrossim|vale ressaltar|é importante (destacar|notar)|em suma|dessa forma|naturalmente|efetivamente|consequentemente|em conclusão|ademais|adicionalmente|jornada|mergulh\\w*|alavanc\\w*|empoder\\w*|foment\\w*|transformador\\w*|holístic\\w*|robust\\w*|abrangente|ecossistema|paradigma|sinergia|catalisador|potencializ\\w*|revolucion\\w*)\\b"},
+  {"nome": "conector acadêmico", "regex": "\\b(além disso|portanto|no entanto|todavia|dessarte)\\b"},
+  {"nome": "CTA nua", "regex": "clique aqui|(^|[.!?]\\s+)saiba mais\\b|garanta (já|seu|sua|a sua|o seu)|adquira|descubra agora|transforme sua vida|comece sua|aproveite (essa|esta) oportunidade|não perca"},
+  {"nome": "abertura-cacoete", "regex": "^\\s*(você sabia que|e se eu te dissesse|imagine|nos dias de hoje|você já se perguntou|olá, tudo bem)"},
+  {"nome": "fórmula", "regex": "tem nome:|a verdade (que|é que) ninguém|ninguém te cont(a|ou)|o que ninguém (te )?cont|é um passo\\b(?! a passo)|existe\\. funciona\\."},
+  {"nome": "dinheiro", "regex": "r\\$ ?\\d|\\b\\d[\\d.,]* ?(mil )?reais\\b"},
+  {"nome": "escassez sem dossiê", "regex": "\\b\\d+ vagas?\\b|últimas? \\d+|só (até|hoje)|sai do ar|tirar do ar|até (amanhã|sexta|domingo)"},
+  {"nome": "emoji, negrito ou hashtag", "regex": "\\*\\*|#\\w|[\\U0001F300-\\U0001FAFF\\u2600-\\u27BF]"},
+  {"nome": "rótulo vazado", "regex": "^(cta|hook|gancho|corpo|metadata|brief|voz)\\s*[:\\]-]"},
+  {"nome": "destino como produto", "regex": "\\b(esse|este|nesse|neste|no|o) (curso|treinamento|programa)\\b"}
+ ]
+}
