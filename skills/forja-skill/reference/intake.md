@@ -66,7 +66,7 @@ Como o usuário vai usar a skill?
 2. Cirúrgico (pedaços isolados: só hook, só CTA, só auditar)
 3. Os dois (fluxo completo + sub-comandos parciais)
 
-E em lote: vai rodar pela forja-tripla ou pela forja-dupla (outros modelos escrevendo)? Toda skill gerada roda em lote; a resposta diz quanto o ESCRITOR.md precisa carregar.
+E em lote: vai rodar pela forja-tripla (outros modelos escrevendo)? Toda skill gerada roda em lote; a resposta diz quanto o ESCRITOR.md precisa carregar.
 ```
 
 ### Pergunta 6: Nome e gatilhos

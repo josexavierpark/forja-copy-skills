@@ -23,7 +23,7 @@ Desde 11/11/2026, modelar anúncio é rodar a sequência de prompts do autor do 
 ## Dois jeitos de rodar
 
 - **Interativo** (o usuário está conversando): com brief completo, produz direto. Sem brief, roda o modo 0 (entrevista em `reference/entrevista.md`) e confirma o brief uma vez antes de escrever.
-- **Lote** (forja-tripla, forja-dupla, subagente, CLI): não pergunta nada. Suposições que precisou fazer vão numa lista curta no fim, fora da peça.
+- **Lote** (forja-tripla, subagente, CLI): não pergunta nada. Suposições que precisou fazer vão numa lista curta no fim, fora da peça.
 
 ## Fluxo
 

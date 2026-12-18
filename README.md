@@ -1,4 +1,4 @@
-# Forja de Copy: 20 skills de resposta direta para o Claude Code
+# Forja de Copy: 17 skills de resposta direta para o Claude Code
 
 Skills de copywriting em PT-BR para o Claude Code, com os bancos de swipe embutidos. Versão de 18/12/2026.
 
@@ -31,14 +31,11 @@ O `verificar.sh` confere o que está instalado e o que falta (chaves, programas)
 | Oferta e VSL | `forja-vsl` | VSL longa em 9 blocos, a partir do briefing ou One Pager |
 | Oferta e VSL | `forja-mini-vsl` | Mini-VSL de 3 a 6 minutos para low ticket, inclusive a que vem depois do quiz |
 | Oferta e VSL | `forja-quiz-nhb` | Funil de quiz que cria o problema e pré-vende a oferta (arquitetura NHB) |
-| Página e e-mail | `forja-pagina-maxima` | Página de vendas low ticket em 14 blocos, do texto ao HTML publicado |
-| Página e e-mail | `copy-email` | E-mail de resposta direta: broadcast, venda, sequência, carrinho |
+| Página | `forja-pagina-maxima` | Página de vendas low ticket em 14 blocos, do texto ao HTML publicado |
 | Conteúdo | `storytelling-conteudo` | Carrossel, legenda, Reels e stories com storytelling em 6 passos |
 | Conteúdo | `engenharia-de-roteiro` | Disseca vídeo viral e audita roteiro por atos e curva de picos de interesse |
 | Conteúdo | `fala-simples` | Reescreve roteiro no registro falado e mede a simplicidade por script |
 | Multimodelo | `forja-tripla` | Lote de peças escrito por três modelos em paralelo, com o Claude dirigindo |
-| Multimodelo | `forja-dupla` | Rascunho no Gemini, direção e revisão no Claude |
-| Multimodelo | `forja-dupla-deepseek` | Rascunho no DeepSeek (uma chamada de API), direção e revisão no Claude |
 | Meta | `forja-skill` | Cria skills de copy novas e guarda a DNA central (regras de forma) que as outras usam |
 | Dependência | `frontend-design`, `ui-ux-pro-max` | Design da página na fase 4 da `forja-pagina-maxima` |
 | Dependência | `transcricao-groq` | Transcrição de vídeo com Groq Whisper, usada pela `engenharia-de-roteiro` |
@@ -68,9 +65,8 @@ O modo padrão das skills de escrita roda só com o Claude Code. Algumas funçõ
 
 | Função | Precisa de |
 |---|---|
-| Escritor DeepSeek (`forja-tripla`, `forja-dupla-deepseek`, `engenharia-de-roteiro`) | `DEEPSEEK_API_KEY` no ambiente ou em `~/.config/deepseek/.env` |
+| Escritor DeepSeek (`forja-tripla`, `engenharia-de-roteiro`) | `DEEPSEEK_API_KEY` no ambiente ou em `~/.config/deepseek/.env` |
 | Escritor GPT (`forja-tripla`) | CLI `codex` com login feito |
-| Escritor Gemini (`forja-dupla`) | CLI `agy` (Antigravity) |
 | Transcrição (`raio-x-ad`, `engenharia-de-roteiro`) | `ffmpeg`, `yt-dlp` e chave da Groq em `~/.config/raio-x-ad/.env` ou `~/.config/groq/apigroq.txt` |
 
 Nenhuma chave vem no repositório. Crie os arquivos você mesmo.

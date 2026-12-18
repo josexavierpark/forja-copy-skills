@@ -68,7 +68,7 @@ Três coisas valem para todas as skills de escrita:
 
 **O que a torna diferente:** arquitetura oculta NHB: o quiz cria o problema (arco positiva, neutra, negativa) até a pessoa assumir o problema como dela. Banco de 9 funis reais anotados.
 
-## Página e e-mail
+## Página
 
 ### forja-pagina-maxima
 **Faz:** página de vendas low ticket em 14 blocos, do texto ao HTML pronto, com escada de dois planos (essencial e premium). Também diagrama uma copy que você já tem.
@@ -77,12 +77,6 @@ Três coisas valem para todas as skills de escrita:
 
 **O que a torna diferente:** vai até o arquivo publicado, com design pelas skills `frontend-design` e `ui-ux-pro-max` e checklist de acabamento. Tabela de páginas doadoras com quando usar cada uma.
 
-### copy-email
-**Faz:** e-mail de resposta direta que leva para VSL ou página: broadcast, e-mail de venda, sequência automática, carrinho abandonado.
-
-**Como pedir:** "sequência de 5 e-mails para [oferta]", "e-mail de carrinho".
-
-**O que a torna diferente:** o e-mail ganha no assunto e na primeira linha, e cada linha entrega a próxima. Um CTA forte, prova específica, gates de preflight antes de escrever.
 
 ## Conteúdo e roteiro
 
@@ -116,19 +110,6 @@ Três coisas valem para todas as skills de escrita:
 
 **O que a torna diferente:** três vozes diferentes no mesmo lote evitam a monotonia de um modelo só. Precisa da chave do DeepSeek e do `codex` com login.
 
-### forja-dupla
-**Faz:** uma peça com rascunho do Gemini e direção do Claude (briefing, busca no swipe, dossiê, auditoria de forma e revisão), usando qualquer skill de escrita.
-
-**Como pedir:** "escreve com o gemini: [peça]".
-
-**O que a torna diferente:** o modelo que escreve não é o que revisa. Precisa do CLI `agy`.
-
-### forja-dupla-deepseek
-**Faz:** o mesmo da forja-dupla, com o DeepSeek escrevendo em uma chamada de API.
-
-**Como pedir:** "escreve com o deepseek: [peça]".
-
-**O que a torna diferente:** rascunho barato e rápido, com o Claude cuidando de tudo que exige juízo. Precisa da chave do DeepSeek.
 
 ## Meta
 

@@ -21,7 +21,7 @@ if [[ "$W" == "sol" || "$W" == "luna" ]]; then
     --extra "Leia também, obrigatoriamente: o brief desta peça em $BRIEF e estes arquivos: ${ANEXOS[*]:-}. Para ler use só comandos de leitura (cat, sed, head); não rode mais nada. $EXTRA" > /dev/null
 elif [[ "$W" == "deepseek" ]]; then
   ARGS=(); for a in ${ANEXOS[@]+"${ANEXOS[@]}"}; do ARGS+=(--anexo "$a"); done
-  bash ~/.claude/skills/forja-dupla-deepseek/scripts/escreve.sh --skill "$SKILL" --modelo "${MODELO_DEEPSEEK:-deepseek-flash}" \
+  bash "$AQUI/escreve-deepseek.sh" --skill "$SKILL" --modelo "${MODELO_DEEPSEEK:-deepseek-flash}" \
     --dossie "$DOSSIE" --anexo "$BRIEF" ${ARGS[@]+"${ARGS[@]}"} --saida "$P/$W/$PFX-$N.md" --palavras "$PAL" --formato "$FORMATO" \
     --extra "$EXTRA Não rode comando de terminal." --timeout 600 > /dev/null
 else

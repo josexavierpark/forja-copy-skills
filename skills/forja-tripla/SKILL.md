@@ -12,12 +12,12 @@ Três escritores, um diretor. Claude monta o dossiê e um brief por peça, divid
 | Escritor | Como roda | Custo | Velocidade |
 |---|---|---|---|
 | **Claude Sonnet 5.5** | subagente `Agent` com `model: sonnet`, 11 a 12 peças por subagente, grava com Write | assinatura | ~1 a 2 min por lote |
-| **DeepSeek V4.1 Flash** (`deepseek-flash`) | API, `forja-dupla-deepseek/scripts/escreve.sh` (o `rodar.sh` passa `--modelo deepseek-flash`) | por token, mais barato que o Pro | ~9 s por CTA curta (teste de 11/11) |
+| **DeepSeek V4.1 Flash** (`deepseek-flash`) | API, `scripts/escreve-deepseek.sh` (o `rodar.sh` passa `--modelo deepseek-flash`) | por token, mais barato que o Pro | ~9 s por CTA curta (teste de 11/11) |
 | **GPT-5.6 Sol** (`gpt-5.6-sol`, esforço `low`) | Codex CLI headless, `scripts/escreve-gpt.sh` (`-c model_reasoning_effort="low"`) | assinatura ChatGPT, login do Codex da máquina (plano Plus ou superior) | ~45 s por CTA curta, contando a leitura dos arquivos (teste de 11/11) |
 
 Histórico: de 22/10 a 10/11/2026 a tripla usou DeepSeek V4 Pro e GPT-5.6 Luna. Para voltar a eles num lote: `MODELO_DEEPSEEK=deepseek-v4-pro` no `config.sh` e `escritor: "luna"` no `specs.json` (o `rodar.sh` ainda aceita). Para trocar o modelo ou o esforço do GPT num lote: `MODELO_GPT` e `ESFORCO_GPT` no `config.sh`.
 
-O Gemini saiu da forja (o 3.1 Pro sumiu do agy em out/2026). A `forja-dupla` (Gemini) continua instalada, fora da tripla.
+O Gemini saiu da forja (o 3.1 Pro sumiu do agy em out/2026).
 
 ## Fluxo
 
@@ -55,4 +55,4 @@ O Gemini saiu da forja (o 3.1 Pro sumiu do agy em out/2026). A `forja-dupla` (Ge
 - **DeepSeek:** `deepseek-flash` é apelido que muda de versão (em 11/11/2026 a API devolve `DeepSeek-V4.1-Flash` no `GET /models`; conferir lá antes de lote grande). Nome datado (`deepseek-v4-0813`) é recusado pela API oficial; existe só em OpenRouter, NVIDIA e DigitalOcean.
 - **Codex:** o script procura `$CODEX_BIN`, depois `codex` no PATH, depois a extensão do ChatGPT no Antigravity (Mac). O login é o do `~/.codex` do usuário que roda. Plano Plus tem limite de uso por janela: lote grande pode bater no teto (o script tenta 2 vezes e marca FALHOU). O Sol no `low` gasta menos desse limite que o Luna.
 
-Relacionadas: `forja-dupla-deepseek`, `forja-ads` (absorveu a copy-ads em 11/11/2026; tem `ESCRITOR.md`, que os scripts mandam aos escritores no lugar do SKILL.md), `anti-slop` (Slop Score).
+Relacionadas: `forja-ads` (absorveu a copy-ads em 11/11/2026; tem `ESCRITOR.md`, que os scripts mandam aos escritores no lugar do SKILL.md), `anti-slop` (Slop Score).

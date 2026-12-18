@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""forja-dupla-deepseek: manda o DeepSeek escrever a peça e devolve o texto limpo pelo stdout.
+"""Escritor DeepSeek da forja-tripla: manda o DeepSeek escrever a peça e devolve o texto limpo pelo stdout.
 
 O Claude monta o prompt (skill de copy + dossiê + anexos) e grava o arquivo final.
 O DeepSeek recebe uma chamada só, não lê disco e não roda comando: ele só escreve.
@@ -66,7 +66,7 @@ def chamar(body, key, timeout, tentativas=3):
         except Exception as e:  # timeout, rede
             ultimo = f"{type(e).__name__}: {e}"
         if i < tentativas:
-            sys.stderr.write(f"[forja-dupla-deepseek] tentativa {i} falhou ({ultimo}), repetindo...\n")
+            sys.stderr.write(f"[forja-tripla deepseek] tentativa {i} falhou ({ultimo}), repetindo...\n")
             time.sleep(5 * i)
     sys.exit(f"falhou: {ultimo}")
 
@@ -131,14 +131,14 @@ def main():
     u = d.get("usage", {})
     det = u.get("completion_tokens_details", {}) or {}
     sys.stderr.write(
-        f"[forja-dupla-deepseek] {a.modelo} · {seg:.1f}s · {len(texto.split())} palavras · "
+        f"[forja-tripla deepseek] {a.modelo} · {seg:.1f}s · {len(texto.split())} palavras · "
         f"entrada {u.get('prompt_tokens')} (cache {u.get('prompt_cache_hit_tokens', 0)}) · "
         f"saída {u.get('completion_tokens')} (raciocínio {det.get('reasoning_tokens', 0)})\n")
     if a.saida:
         p = pathlib.Path(a.saida)
         p.parent.mkdir(parents=True, exist_ok=True)
         p.write_text(texto + "\n", encoding="utf-8")
-        sys.stderr.write(f"[forja-dupla-deepseek] gravado em {a.saida}\n")
+        sys.stderr.write(f"[forja-tripla deepseek] gravado em {a.saida}\n")
     print(texto)
 
 

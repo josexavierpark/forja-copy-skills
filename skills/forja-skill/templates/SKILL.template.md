@@ -21,7 +21,7 @@ user-invocable: true
 ## Dois jeitos de rodar
 
 - **Interativo** (o usuário está conversando): com brief completo, produz direto. Sem brief, roda a entrevista ([reference/intake.md](reference/intake.md)) e confirma o brief uma vez.
-- **Lote** (forja-tripla, forja-dupla, subagente): não pergunta nada. Suposições vão numa lista curta no fim, fora da peça.
+- **Lote** (forja-tripla, subagente): não pergunta nada. Suposições vão numa lista curta no fim, fora da peça.
 
 ## Fluxo
 

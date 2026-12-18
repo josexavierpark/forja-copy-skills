@@ -1,7 +1,7 @@
 #!/bin/bash
 # escreve-gpt.sh: um modelo GPT pelo Codex CLI (login da assinatura ChatGPT) escreve a peça.
 # Padrão da forja tripla desde 11/11/2026: GPT-5.6 Sol no esforço low ("leve").
-# Mesma interface do escreve.sh da forja-dupla. O Luna só lê arquivos; quem grava é este script.
+# Mesma interface do escreve-deepseek.sh. O Luna só lê arquivos; quem grava é este script.
 set -uo pipefail
 # Ordem: $CODEX_BIN, codex no PATH, extensão do ChatGPT no Antigravity (Mac).
 CODEX="${CODEX_BIN:-$(command -v codex 2>/dev/null || ls -d ~/.antigravity-ide/extensions/openai.chatgpt-*/bin/macos-aarch64/codex 2>/dev/null | sort -V | tail -1)}"

@@ -30,7 +30,7 @@ if [ -n "$CODEX" ] && [ -x "$CODEX" ]; then
   bom "codex ($CODEX: escritor GPT)"
   [ -f "$HOME/.codex/auth.json" ] && bom "codex com login feito" || ruim "login do codex (rode: codex login)"
 else
-  ruim "codex (escritor GPT; veja "Chaves e programas opcionais" no README)"
+  ruim "codex (escritor GPT; veja o README)"
 fi
 
 echo
@@ -45,7 +45,7 @@ command -v ffmpeg >/dev/null && bom "ffmpeg" || echo "  [opcional] ffmpeg (brew 
 command -v yt-dlp >/dev/null && bom "yt-dlp" || echo "  [opcional] yt-dlp (brew install yt-dlp)"
 if [ -n "${GROQ_API_KEY:-}" ] || grep -qs "gsk_" "$HOME/.config/groq/apigroq.txt" "$HOME/.config/raio-x-ad/.env"; then bom "chave da Groq"
 else echo "  [opcional] chave da Groq em ~/.config/groq/apigroq.txt"; fi
-command -v agy >/dev/null && bom "agy (escritor Gemini da forja-dupla)" || echo "  [opcional] agy (só para a forja-dupla)"
+
 
 echo
 echo "Teste do buscador de anúncios (sem custo)"
